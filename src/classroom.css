@@ -1,0 +1,86 @@
+.studio {
+  margin: 22px 0;
+  border: 1px solid #29465a;
+  background: #101e30;
+  padding: 18px;
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+}
+.studio fieldset {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  margin: 0;
+}
+.studio label,
+.studio small,
+.studio em,
+.studio strong {
+  display: block;
+  margin: 12px 0;
+}
+.studio input:not([type="checkbox"]),
+.studio textarea {
+  display: block;
+  width: 100%;
+  background: #081224;
+  border: 1px solid #39516b;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+.studio button,
+.studio a {
+  display: inline-block;
+  padding: 10px 13px;
+  background: #243955;
+  border: none;
+  color: white;
+  border-radius: 9px;
+  margin: 4px 6px 8px 0;
+  font-size: 14px;
+}
+.studio button:disabled {
+  opacity: 0.5;
+}
+.studio .go {
+  background: #39d9b3;
+  color: #071b24;
+  font-weight: 700;
+}
+.studio ol {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  color: #acbcd6;
+  font-size: 13px;
+}
+.studio [aria-current],
+.studio em {
+  color: #39d9b3;
+}
+.studio blockquote {
+  border-left: 2px solid #39d9b3;
+  margin: 12px 0;
+  padding-left: 14px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.studio .board {
+  background: #081421 radial-gradient(#203247 1px, transparent 1px) 0 0/16px
+    16px;
+  padding: 16px;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+.studio svg {
+  width: 100%;
+  max-height: 170px;
+}
+.studio summary {
+  cursor: pointer;
+  margin-top: 14px;
+}
