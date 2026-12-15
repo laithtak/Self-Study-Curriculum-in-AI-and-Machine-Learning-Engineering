@@ -5,7 +5,7 @@ This is the interactive companion to the [original 96-week curriculum](README.md
 ## Develop locally
 
 \`\`\`bash
-npm install
+npm ci
 npm run dev
 \`\`\`
 
@@ -45,7 +45,7 @@ Add evidence links and reviewer feedback, accessible graphical knowledge maps, u
 Use Node 22, Python 3.12, Poppler's pdftotext and util-linux prlimit. Run from the checkout with GITHUB_PAGES unset.
 
 ```sh
-npm install --no-package-lock
+npm ci
 npm run build
 python -m venv .venv
 source .venv/bin/activate
